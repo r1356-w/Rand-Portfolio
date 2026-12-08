@@ -2,7 +2,7 @@
   "name": "rand-oraij-portfolio",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://r1356-w.github.io/Rand-Portfolio",
+  "homepage": "https://randoraij.dev",
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
     "ajv": "^8.18.0",

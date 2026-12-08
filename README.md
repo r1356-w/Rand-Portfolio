@@ -2,7 +2,7 @@
 
 Personal portfolio of Rand Oraij, Full-Stack Developer (Web & Mobile). A static React single-page site with projects, experience, education, skills and a working contact form.
 
-**Live:** https://r1356-w.github.io/Rand-Portfolio/
+**Live:** https://randoraij.dev/
 
 ## Tech Stack
 
