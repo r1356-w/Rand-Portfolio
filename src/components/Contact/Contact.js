@@ -131,8 +131,7 @@ export default function Contact() {
               <motion.a
                 key={link.label}
                 href={link.href}
-                target="_blank"
-                rel="noreferrer"
+                {...(link.href.startsWith("http") && { target: "_blank", rel: "noreferrer" })}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, delay: i * 0.1 }}
