@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/Rand-Portfolio/static/css/main.c92366d7.css",
-    "main.js": "/Rand-Portfolio/static/js/main.a33f6fde.js",
-    "index.html": "/Rand-Portfolio/index.html",
-    "main.c92366d7.css.map": "/Rand-Portfolio/static/css/main.c92366d7.css.map",
-    "main.a33f6fde.js.map": "/Rand-Portfolio/static/js/main.a33f6fde.js.map"
+    "main.css": "/static/css/main.c92366d7.css",
+    "main.js": "/static/js/main.2b093885.js",
+    "index.html": "/index.html",
+    "main.c92366d7.css.map": "/static/css/main.c92366d7.css.map",
+    "main.2b093885.js.map": "/static/js/main.2b093885.js.map"
   },
   "entrypoints": [
     "static/css/main.c92366d7.css",
-    "static/js/main.a33f6fde.js"
+    "static/js/main.2b093885.js"
   ]
 }
