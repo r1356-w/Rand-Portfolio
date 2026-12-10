@@ -90,6 +90,8 @@ export default function Contact() {
       );
       setStatus("sent");
       setForm({ name: "", email: "", message: "", company: "" });
+      // Google Analytics key event (no personal data sent)
+      window.gtag?.("event", "generate_lead", { form_name: "contact" });
     } catch (error) {
       console.error('Error sending email:', error);
       setStatus("error");
