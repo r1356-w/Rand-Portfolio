@@ -101,7 +101,7 @@ const projects = [
     title: "Hebr — Private Tutoring Platform",
     icon: "📚",
     type: "Full-Stack Web & Mobile Platform",
-    role: "Built the React/Node.js web app and the Flutter mobile app.",
+    role: "Built at Sityx: the React/Node.js web app and the Flutter mobile app.",
     description:
       "A live tutoring marketplace connecting students and parents in the UAE with vetted private tutors — subscription-based hour packages, tutor and agent onboarding, and progress reporting for parents.",
     highlights: [
@@ -177,7 +177,8 @@ const projects = [
     platform: "mobile",
     title: "Dream Weaver",
     icon: "🧠",
-    type: "AI Mobile App",
+    type: "AI Mobile App · Graduation Project",
+    role: "Graduation project for my ITE degree (Data Science), graded 89/100.",
     description:
       "A Flutter mobile app that transforms text-based dream descriptions into high-quality AI-generated visual scenes using HuggingFace & OpenAI, backed by a GPU-accelerated processing pipeline.",
     highlights: [
