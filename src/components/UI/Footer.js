@@ -16,7 +16,7 @@ export default function Footer() {
             { label: "GitHub", href: "https://github.com/r1356-w" },
             { label: "LinkedIn", href: "https://www.linkedin.com/in/eng-rand-oraij-9b6a23443" },
             { label: "WhatsApp", href: "https://wa.me/963992684568" },
-            { label: "Email", href: "mailto:randorij27@gmail.com" },
+            { label: "Email", href: "mailto:randoraij.dev@gmail.com" },
           ].map((link) => (
             <a
               key={link.label}

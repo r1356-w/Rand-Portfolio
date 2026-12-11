@@ -51,7 +51,7 @@ export default class ErrorBoundary extends React.Component {
           Reload page
         </button>
         <p style={{ color: "#94A3B8", fontSize: 14 }}>
-          <a href="mailto:randorij27@gmail.com" style={link}>randorij27@gmail.com</a>
+          <a href="mailto:randoraij.dev@gmail.com" style={link}>randoraij.dev@gmail.com</a>
           {" · "}
           <a href="https://wa.me/963992684568" style={link}>WhatsApp</a>
         </p>

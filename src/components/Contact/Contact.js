@@ -43,8 +43,8 @@ const contactLinks = [
   },
   {
     label: "Email",
-    value: "randorij27@gmail.com",
-    href: "mailto:randorij27@gmail.com",
+    value: "randoraij.dev@gmail.com",
+    href: "mailto:randoraij.dev@gmail.com",
     icon: (
       <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
         <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -234,8 +234,8 @@ export default function Contact() {
                 </h3>
                 <p className="text-slate-400 text-sm mb-4">
                   Failed to send your message. Please try again, or reach me directly at{" "}
-                  <a href="mailto:randorij27@gmail.com" className="text-cyan-400 hover:underline">
-                    randorij27@gmail.com
+                  <a href="mailto:randoraij.dev@gmail.com" className="text-cyan-400 hover:underline">
+                    randoraij.dev@gmail.com
                   </a>{" "}
                   or on{" "}
                   <a href="https://wa.me/963992684568" target="_blank" rel="noreferrer" className="text-cyan-400 hover:underline">
