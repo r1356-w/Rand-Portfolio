@@ -32,7 +32,7 @@ const projects = [
     type: "Mobile App",
     role: "Flutter developer — built the app UI at Sityx.",
     description:
-      "A local Uber-style taxi ride-hailing app for Suwayda, built at Sityx. Responsible for designing and implementing the full user-facing interface using Flutter, delivering a smooth, intuitive booking and ride-tracking experience.",
+      "A local Uber-style taxi ride-hailing app for Suwayda, developed at Sityx. I built the full rider-facing interface in Flutter from the UI designer's designs, delivering a smooth, intuitive booking and ride-tracking experience.",
     highlights: [
       "Complete rider UI: booking flow, driver matching, and live ride tracking",
       "Clean, responsive Flutter interface optimized for the local market",
