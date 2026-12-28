@@ -31,7 +31,7 @@ const experiences = [
     company: "Al-Anqoud Multi-Service Platform",
     period: "08/2025 – 12/2025",
     type: "Volunteer",
-    description: "Volunteer Flutter developer for Al-Anqoud, a community initiative improving bread distribution services in Suwayda. Built the citizen- and agent-facing app for managing bread quotas, including a high-speed QR validation module, offline-first local caching with background sync for areas with unstable connectivity, and an accessible, WCAG-conscious UI for all demographics, including elderly users.",
+    description: "Volunteer Flutter developer for Al-Anqoud, a community initiative to better organize essential services in Suwayda, starting with bread distribution and planned to expand to fuel and humanitarian aid. Worked in a small team on the citizen and bakery sections, including QR validation, offline-first caching with background sync for areas with unstable connectivity, and an accessible UI for all ages, including elderly users.",
     skills: ["Flutter", "QR Code Scanning", "Offline-First Architecture", "CI/CD", "Accessibility (WCAG)"],
     accent: "#22D3EE",
   },
