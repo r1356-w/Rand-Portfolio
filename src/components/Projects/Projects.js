@@ -10,9 +10,9 @@ const projects = [
     title: "Blink Delivery — Multi-App Platform",
     icon: "🛵",
     type: "Mobile Delivery Platform",
-    role: "Flutter developer on the redesign of the customer, driver, and store apps.",
+    role: "Flutter developer: redesigned the customer, driver, and store apps and built new features.",
     description:
-      "A live delivery platform serving real customers and orders. At Casper AI, I was a core contributor to the redesign of its three existing Flutter apps: customer, driver and store. I reworked their screens while keeping them working with GetX, backend APIs, Firebase and Google Maps.",
+      "A live delivery platform serving real customers and orders. At Casper AI, I was a core contributor to its three Flutter apps: customer, driver and store. I redesigned the existing apps and built new features, while keeping everything working with GetX, backend APIs, Firebase and Google Maps.",
     highlights: [
       "Customer app: feature-first Flutter (GetX, Dio) covering auth, catalog, cart, checkout, and order tracking",
       "Store app: order, product, and review management for store owners",
