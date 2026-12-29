@@ -8,7 +8,7 @@ const experiences = [
     company: "Casper AI",
     period: "07/2026 – 11/2026",
     type: "Part-time · Remote",
-    description: "Built cross-platform mobile applications with Flutter for AI-driven products. Responsible for implementing clean, maintainable UI architecture, managing complex app state, and integrating with backend and AI services to deliver smooth, production-ready experiences.",
+    description: "Core contributor to the redesign of Blink Delivery, a live delivery platform with three Flutter apps for customers, drivers and stores. Reworked existing screens, managed app state with GetX, and kept the apps working with backend APIs, Firebase and Google Maps.",
     skills: ["Flutter", "Dart", "Mobile Development", "State Management", "API Integration"],
     accent: "#22D3EE",
   },
